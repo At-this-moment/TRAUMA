@@ -104,7 +104,7 @@ That’s why I named this place TRAUMA.
 
 [![6월 15일을 선택한 달력과 같은 날짜의 글이 강조된 목록](./docs/images/calendar.webp)](https://dlguswo.com/)
 
-날짜보다 앨범 표지가 먼저 떠오르면 [Music](https://dlguswo.com/category/노래/)에서 같은 곡을 찾을 수 있다. aespa의 두 번째 정규 앨범 **LEMONADE**에 커서를 올리면 앨범이 뒤집히고 오른쪽 칸이 표지의 연두색으로 물든다.
+날짜보다 앨범 표지가 먼저 떠오르면 [Music](https://dlguswo.com/category/노래/)에서 같은 곡을 찾을 수 있다. aespa의 두 번째 정규 앨범 **LEMONADE**에 커서를 올리면 표지 가장자리에 연두색 빛이 번지고, 뒤집힌 앨범 뒷면에 가수와 곡명이 나타난다.
 
 [![LEMONADE의 뒷면과 가운데 목록에서 함께 강조된 aespa의 'Til We Die](./docs/images/music.webp)](https://dlguswo.com/category/노래/)
 
@@ -139,7 +139,7 @@ That’s why I named this place TRAUMA.
 3. Astro 5가 달력, 목록, 글 본문을 HTML로 만든다. 표지가 없는 글에는 Satori와 resvg로 제목과 카테고리 색을 담은 1,200 × 630px 공유 이미지를 만든다.
 4. 배포가 끝나면 자바스크립트를 꺼도 글을 읽을 수 있다. 좋아요 버튼과 로딩 표시에는 React 19와 React Bits를 쓴다.
 
-로그인 없이도 글과 댓글에 별을 누르고 댓글이나 답글을 남길 수 있다. 비회원의 댓글과 좋아요는 브라우저 쿠키로 구분한다. GitHub나 Google로 로그인한 상태에서 남긴 반응은 계정에 저장한다.
+로그인 없이도 글과 댓글에 별을 누르고 댓글이나 답글을 남길 수 있다. 비회원은 글과 댓글마다 같은 브라우저나 같은 공인 IP에서 좋아요를 하나만 남길 수 있다. 좋아요 취소와 댓글 삭제는 작성한 브라우저의 쿠키로 확인한다. GitHub나 Google로 로그인한 상태에서 남긴 반응은 계정에 저장한다.
 
 | 저장 위치 | 보관하는 내용 |
 | --- | --- |
