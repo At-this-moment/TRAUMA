@@ -11,11 +11,92 @@
   <a href="#배경화면">배경화면</a>
 </p>
 
-어떤 노래는 첫 소절만 들어도 그날의 공기까지 생각난다. 책에 그어 둔 밑줄 하나에 그때의 내가 고스란히 남아 있기도 하다.
+살아온 날들 중 단 하루를 다시 살아볼 수 있다면 나는 어떤 날을 고를까.
 
-좋은 기억도 트라우마처럼 오래도록 생생하게 남을 수 있겠다는 생각이 들었다. 이곳에 **트라우마**라는 이름을 붙인 이유다.
+아마 일기에 별일 없었다고 적어 놓은 날 중 하루일 것 같다.
 
-트라우마는 이현재의 개인 블로그다. 2025년 3월부터 [일기](https://dlguswo.com/category/일기/)와 독서 기록, 그날 듣던 노래를 모으고 있다. 이전 이름은 **티끌**이다.
+아침에 일어나 익숙한 목소리를 듣고, 좋아하는 사람들과 밥을 먹고, 별것도 아닌 이야기에 한참을 웃다가 내일 보자는 인사를 나누고 집으로 돌아오던 날.
+
+그날로 돌아가면 무얼 하고 싶을까 생각해 봤는데, 딱히 하고 싶은 게 없다. 그날 했던 일들을 그대로 다시 하고 싶다.
+
+다만 밥을 조금 더 천천히 먹고, 하던 이야기를 조금 더 오래 듣고, 헤어지고 나서는 한 번쯤 뒤를 돌아볼 것 같다.
+
+지나고 나서야 소중함을 깨닫는 것들이 있다.
+
+매일같이 지나던 길을 어느 날 마지막으로 걷게 되고, 매일같이 만나던 사람과 어느 날 마지막으로 인사를 나눈다. 그리고 대부분의 경우 우리는 그게 마지막이라는 사실을 한참이 지나서야 알게 된다.
+
+그래서 나는 평범한 하루를 기록하는 일이 좋다.
+
+언젠가 내가 그토록 돌아가고 싶어 할 하루를 살고 있으면서도, 정작 오늘의 나는 그 사실을 모르고 있을 테니까.
+
+***
+
+한 번 있었던 일로 몇 번이고 행복해질 수 있다는 게 좋다.
+
+오래전 그날의 나는 이미 그날의 몫만큼 충분히 행복했을 텐데, 그날을 기억하는 것만으로도 오늘의 내가 또 한 번 행복해질 수 있다는 게 좋다.
+
+문득 그런 생각이 들었다.
+
+잊고 싶은 기억은 아무리 애를 써도 지워지지 않고, 수년이 지난 어느 날에도 불쑥 찾아와 그때의 감정을 고스란히 느끼게 한다.
+
+좋은 기억도 그럴 수는 없을까.
+
+살아가는 일이 조금은 버거운 어느 날, 까맣게 잊고 지내던 행복한 기억 하나가 예고도 없이 찾아와 주었으면 좋겠다.
+
+그때 참 행복했었다는 사실을 기억하는 데서 그치지 않고, 그때의 행복을 다시 한번 누릴 수 있을 만큼 생생하게.
+
+그렇게 오래전의 내가 먼 훗날의 나를 행복하게 해 줄 수 있었으면 좋겠다.
+
+**나는 좋은 기억도 트라우마처럼 남았으면 좋겠다.**
+
+이곳에 트라우마라는 이름을 붙인 이유다.
+
+<details>
+<summary><strong>Read in English</strong></summary>
+
+If I could live just one day of my life over again, which would I choose?
+
+Probably one of the days when I wrote in my diary, “Nothing much happened today.”
+
+A day when I woke up to a familiar voice, shared a meal with people I love, laughed for ages over nothing in particular, said “See you tomorrow,” and went home.
+
+I’ve thought about what I’d want to do if I could go back. Nothing in particular comes to mind. I’d want to spend that day exactly as I did the first time.
+
+I’d eat a little more slowly, though. I’d listen a little longer. And after we said goodbye, I think I’d turn around for one more look.
+
+Some things are over before we realize how much they meant to us.
+
+One day we take our usual route for the last time. One day we say goodbye for the last time to someone we see every day. Most of us don’t realize it was the last time until much later.
+
+That’s why I like writing about ordinary days.
+
+Today could be the very day I’ll long to go back to years from now, and I wouldn’t even know it.
+
+***
+
+I love that something can happen just once and make me happy over and over again.
+
+All those years ago, I had a whole day’s worth of happiness. I love that just remembering that day lets me have some of it all over again.
+
+Then a thought occurred to me.
+
+Some memories won’t fade, no matter how hard I try to forget them. Years later, they can come back without warning, and I feel everything I felt then.
+
+Couldn’t good memories do that, too?
+
+Someday, when life feels a little too heavy, I hope a happy memory I’ve forgotten all about comes back to me out of the blue.
+
+I hope it comes back so vividly that, for a moment, I’m as happy as I was then.
+
+That’s how I’d like the person I was long ago to bring joy to the person I’ll be someday.
+
+**I want good memories to stay with me the way trauma does.**
+
+That’s why I named this place TRAUMA.
+
+</details>
+
+트라우마는 2025년 3월부터 [일기](https://dlguswo.com/category/일기/)와 독서 기록, 그날 듣던 노래를 모아 온 개인 블로그다. 이전 이름은 **티끌**이다.
 
 ## 달력에서 그날 듣던 노래까지
 
