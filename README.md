@@ -98,11 +98,15 @@ That’s why I named this place TRAUMA.
 
 트라우마는 2025년 3월부터 [일기](https://dlguswo.com/category/일기/)와 독서 기록, 그날 듣던 노래를 모아 온 개인 블로그다. 이전 이름은 **티끌**이다.
 
+## 장소로 찾는 기록
+
+[홈 지도](https://dlguswo.com/)에서 별을 누르면 그 장소와 연결된 글이나 사진을 열 수 있다. 가까운 장소는 묶어서 표시하고 지도를 확대하면 따로 보인다. 글의 **지도에서 보기**를 누르면 그 글에 표시한 장소로 돌아간다.
+
 ## 달력에서 그날 듣던 노래까지
 
-[홈 달력](https://dlguswo.com/)에서 2026년 6월 15일을 누르면 그날 기록한 두 곡이 뜬다. 첫 곡은 aespa의 〈'Til We Die〉다. 가운데 목록에서도 같은 날짜의 두 곡이 강조된다.
+[달력](https://dlguswo.com/calendar/)에서 2026년 6월 15일을 누르면 그날 기록한 두 곡이 뜬다. 첫 곡은 aespa의 〈'Til We Die〉다. 가운데 목록에서도 같은 날짜의 두 곡이 강조된다.
 
-[![6월 15일을 선택한 달력과 같은 날짜의 글이 강조된 목록](./docs/images/calendar.webp)](https://dlguswo.com/)
+[![6월 15일을 선택한 달력과 같은 날짜의 글이 강조된 목록](./docs/images/calendar.webp)](https://dlguswo.com/calendar/)
 
 날짜보다 앨범 표지가 먼저 떠오르면 [Music](https://dlguswo.com/category/노래/)에서 같은 곡을 찾을 수 있다. aespa의 두 번째 정규 앨범 **LEMONADE**에 커서를 올리면 표지 가장자리에 연두색 빛이 번지고, 뒤집힌 앨범 뒷면에 가수와 곡명이 나타난다.
 
